@@ -592,12 +592,13 @@ p {
 }
 
 .focus-copy h2,
-.project-copy h2 {
+.project-copy h2,
+.project-copy h3 {
   font-size: clamp(1.8rem, 2.6vw, 2.55rem);
 }
 
 .focus-copy > p:last-child,
-.project-copy > p:last-child {
+.project-copy > p:last-of-type {
   margin: 20px 0 0;
   color: var(--ink-soft);
   font-size: 1rem;
@@ -861,6 +862,82 @@ p {
 }
 
 /* Projects */
+
+.microcontroller-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.microcontroller-card .build-copy > p:not(.build-status) {
+  font-size: 1rem;
+}
+
+.embedded-diagram {
+  --diagram-color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  padding: 28px;
+  border-bottom: 1px solid var(--line);
+  background: #e6e9dd;
+}
+
+.embedded-diagram.diagram-blue {
+  --diagram-color: var(--blue-deep);
+  background: #e7ebf4;
+}
+
+.diagram-node {
+  flex: 0 1 140px;
+  min-width: 0;
+  padding: 15px 12px;
+  border: 1px solid var(--diagram-color);
+  border-radius: 12px;
+  color: var(--diagram-color);
+  background: var(--paper-bright);
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.diagram-connection {
+  position: relative;
+  flex: 1 0 28px;
+  max-width: 88px;
+  height: 2px;
+  overflow: hidden;
+  background: var(--line);
+}
+
+.diagram-connection::after {
+  position: absolute;
+  inset: 0 auto 0 -30%;
+  width: 30%;
+  content: "";
+  background: var(--diagram-color);
+}
+
+.microcontroller-card.is-visible .diagram-connection::after {
+  animation: embedded-signal 3.5s ease-in-out infinite;
+}
+
+@keyframes embedded-signal {
+  to { left: 100%; }
+}
+
+@media (max-width: 620px) {
+  .microcontroller-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .embedded-diagram {
+    min-height: 130px;
+    padding: 24px;
+  }
+}
 
 .featured-projects {
   display: grid;

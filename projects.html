@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Selected AI, machine-learning, and personal projects by Pratiksha Pendse." />
+    <meta name="description" content="Microcontroller, embedded-systems, AI/ML, and personal projects by Pratiksha Pendse." />
     <meta name="theme-color" content="#f4f2ec" />
     <title>Projects — Pratiksha Pendse</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231b5e5a'/%3E%3Ccircle cx='36' cy='27' r='18' fill='%232f5bff'/%3E%3Cpath d='M17 47c12-14 27-16 36-7-8 12-27 16-36 7Z' fill='%23aaab5f'/%3E%3C/svg%3E" />
@@ -32,14 +32,44 @@
         <div class="page-shell page-intro-grid reveal">
           <p class="page-kicker">Projects</p>
           <div>
-            <h1>A few personal projects.</h1>
-            <p class="page-summary">Two completed AI/ML projects, followed by three projects in progress.</p>
+            <h1>Projects I've built.</h1>
+            <p class="page-summary">Embedded systems, applied ML, and a few ideas in progress.</p>
           </div>
         </div>
       </header>
 
       <div class="page-content page-shell">
-        <section aria-labelledby="selected-projects-title">
+        <section aria-labelledby="microcontrollers-title">
+          <header class="section-bar reveal"><h2 id="microcontrollers-title">Embedded systems</h2><p>Projects using Linux, ESP32, Arduino, and Raspberry Pi.</p></header>
+          <div class="microcontroller-grid">
+            <article class="build-card microcontroller-card reveal">
+              <div class="embedded-diagram" aria-hidden="true"><span class="diagram-node">ESP32</span><span class="diagram-connection"></span><span class="diagram-node">ThingSpeak</span></div>
+              <div class="build-copy"><p class="build-status">ESP32 · B.E. project</p><h3>Smart ambulance &amp; patient monitoring</h3><p>An ambulance traffic-management project that sent patient data to hospitals through ThingSpeak. The code online is a 2026 rebuild with simulated sensors.</p><a class="build-link" href="https://github.com/kshatipra/Smart_Way_For_Ambulance" target="_blank" rel="noopener noreferrer">View code</a></div>
+            </article>
+
+            <article class="build-card microcontroller-card reveal">
+              <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">Sensor service</span><span class="diagram-connection"></span><span class="diagram-node">Health manager</span></div>
+              <div class="build-copy"><p class="build-status">Linux · C++17</p><h3>MiniSDV</h3><p>A sensor service that sends data 100 times per second, and a manager that restarts it after a crash or hang.</p><a class="build-link" href="https://github.com/kshatipra/MiniSDV" target="_blank" rel="noopener noreferrer">View code</a></div>
+            </article>
+
+            <article class="build-card microcontroller-card reveal">
+              <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">IMU</span><span class="diagram-connection"></span><span class="diagram-node">Linux</span></div>
+              <div class="build-copy"><p class="build-status">Linux kernel · C</p><h3>Real-time sensor driver</h3><p>A kernel driver that reads a motion sensor 100 times per second and measures its own delays. Tested with a simulated sensor.</p><a class="build-link" href="https://github.com/kshatipra/rt-imu-driver" target="_blank" rel="noopener noreferrer">View code</a></div>
+            </article>
+
+            <article class="build-card microcontroller-card reveal">
+              <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">C / C++</span><span class="diagram-connection"></span><span class="diagram-node">Arduino</span></div>
+              <div class="build-copy"><p class="build-status">Arduino · C/C++</p><h3>Robots</h3><p>Line-following, voice-controlled, and object-following robots, programmed in C/C++ and tested on hardware.</p><a class="build-link" href="https://github.com/kshatipra/Simple_Robotics" target="_blank" rel="noopener noreferrer">View code</a></div>
+            </article>
+
+            <article class="build-card microcontroller-card reveal">
+              <div class="embedded-diagram" aria-hidden="true"><span class="diagram-node">Remote control</span><span class="diagram-connection"></span><span class="diagram-node">Appliances</span></div>
+              <div class="build-copy"><p class="build-status">Arduino · Raspberry Pi</p><h3>Home automation</h3><p>Remote control of home appliances using Arduino and Raspberry Pi.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="building-block" aria-labelledby="selected-projects-title">
           <header class="section-bar reveal"><h2 id="selected-projects-title">Completed AI/ML</h2><p>Two projects built to explore predictive maintenance and assistive computer vision.</p></header>
           <div class="featured-projects">
             <article class="project-card reveal">
@@ -50,8 +80,8 @@
               </div>
               <div class="project-copy">
                 <p class="card-label">Predictive maintenance</p>
-                <h2>Fleet reliability model and dashboard</h2>
-                <p>A Remaining Useful Life model and Streamlit dashboard for exploring predicted failure risk in NASA’s CMAPSS data.</p>
+                <h3>Fleet reliability model and dashboard</h3>
+                <p>A Remaining Useful Life model and Streamlit dashboard for exploring predicted failure risk in NASA’s CMAPSS data.</p><a class="build-link" href="https://github.com/kshatipra/engine-failure-prediction" target="_blank" rel="noopener noreferrer">View a newer, simpler version</a>
               </div>
             </article>
 
@@ -62,7 +92,7 @@
               </div>
               <div class="project-copy">
                 <p class="card-label">Assistive vision</p>
-                <h2>Speak to See</h2>
+                <h3>Speak to See</h3>
                 <p>A voice-driven tool that identifies objects, reads visible text, and describes the live camera view aloud.</p>
               </div>
             </article>
