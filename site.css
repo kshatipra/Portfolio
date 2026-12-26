@@ -920,7 +920,7 @@ p {
   background: var(--diagram-color);
 }
 
-.microcontroller-card.is-visible .diagram-connection::after {
+.is-visible .diagram-connection::after {
   animation: embedded-signal 3.5s ease-in-out infinite;
 }
 
@@ -1066,6 +1066,187 @@ p {
 .box-person { left: 17%; top: 26%; width: 28%; height: 55%; }
 .box-text { right: 11%; top: 20%; width: 32%; height: 24%; border-color: var(--blue); }
 .box-text span { background: var(--blue); color: #fff; }
+
+/* Highlights and smaller projects */
+
+.project-card-wide {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card-wide .project-visual {
+  border-right: 1px solid var(--line);
+  border-bottom: 0;
+}
+
+.project-card-wide .project-copy {
+  align-self: center;
+  padding: 40px;
+}
+
+.featured-projects .project-visual {
+  min-height: 320px;
+}
+
+.photo-visual {
+  background: #fff;
+}
+
+.photo-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-projects .robot-visual {
+  min-height: 400px;
+}
+
+.robot-visual img,
+.whole-visual img {
+  padding: 14px;
+  object-fit: contain;
+}
+
+.diagram-stack {
+  flex-direction: column;
+  gap: 26px;
+}
+
+.diagram-row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.phones-visual {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 34px 24px 0;
+  background: #e6e9dd;
+}
+
+.phones-visual img {
+  position: static;
+  width: min(42%, 210px);
+  height: 286px;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 18px 18px 0 0;
+  object-position: top;
+}
+
+.log-visual {
+  display: grid;
+  align-content: center;
+  gap: 9px;
+  padding: 26px 32px;
+  background: #e7ebf4;
+}
+
+.log-visual p {
+  margin: 0 0 6px;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.log-row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 48px;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+}
+
+.log-row i {
+  width: var(--share);
+  min-width: 3px;
+  height: 16px;
+  border-radius: 0 4px 4px 0;
+  background: #93a0c6;
+}
+
+.log-row.is-high i {
+  background: var(--blue-deep);
+}
+
+.log-row b {
+  font-weight: 500;
+  text-align: right;
+}
+
+.log-row.is-high b,
+.log-row.is-high span {
+  font-weight: 700;
+}
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.repo-groups {
+  columns: 2;
+  column-gap: 56px;
+}
+
+.repo-group {
+  margin-bottom: 44px;
+  break-inside: avoid;
+}
+
+.repo-group h3 {
+  font-size: 1.45rem;
+}
+
+.repo-group ul {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repo-group li {
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+
+.repo-group a {
+  color: var(--green);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.repo-group span {
+  display: block;
+  margin-top: 3px;
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+}
+
+.build-visual.vision-visual {
+  min-height: 205px;
+}
+
+.build-visual .vision-frame {
+  inset: 24px;
+}
+
+.home-projects .text-link {
+  justify-self: start;
+}
+
+.home-projects {
+  padding: 64px 0 clamp(80px, 9vw, 120px);
+  border-top: 1px solid var(--line);
+}
 
 .building-block {
   margin-top: 84px;
@@ -1605,7 +1786,7 @@ p {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .build-card:last-child {
+  .building-grid .build-card:last-child {
     grid-column: 1 / -1;
   }
 }
@@ -1685,9 +1866,26 @@ p {
 
   .focus-card:last-child,
   .paper-card:last-child,
-  .build-card:last-child,
+  .building-grid .build-card:last-child,
   .info-card-wide {
     grid-column: auto;
+  }
+
+  .project-card-wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card-wide .project-visual {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .project-card-wide .project-copy {
+    padding: 28px 28px 32px;
+  }
+
+  .repo-groups {
+    columns: 1;
   }
 
   .role-item {
@@ -1803,9 +2001,25 @@ p {
     padding: 29px 0;
   }
 
-  .fleet-visual,
-  .vision-visual {
-    min-height: 290px;
+  .featured-projects .project-visual {
+    min-height: 260px;
+  }
+
+  .featured-projects .robot-visual {
+    min-height: 310px;
+  }
+
+  .phones-visual {
+    padding-inline: 16px;
+    gap: 16px;
+  }
+
+  .log-visual {
+    padding-inline: 24px;
+  }
+
+  .project-card-wide .project-copy {
+    padding: 24px;
   }
 
   .building-block {

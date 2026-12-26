@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Microcontroller, embedded-systems, AI/ML, and personal projects by Pratiksha Pendse." />
+    <meta name="description" content="Robotics, embedded-systems, AI/ML, test automation, and personal projects by Pratiksha Pendse." />
     <meta name="theme-color" content="#f4f2ec" />
     <title>Projects — Pratiksha Pendse</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231b5e5a'/%3E%3Ccircle cx='36' cy='27' r='18' fill='%232f5bff'/%3E%3Cpath d='M17 47c12-14 27-16 36-7-8 12-27 16-36 7Z' fill='%23aaab5f'/%3E%3C/svg%3E" />
@@ -33,69 +33,180 @@
           <p class="page-kicker">Projects</p>
           <div>
             <h1>Projects I've built.</h1>
-            <p class="page-summary">Embedded systems, applied ML, and a few ideas in progress.</p>
+            <p class="page-summary">Robotics, embedded systems, applied ML, and test automation.</p>
           </div>
         </div>
       </header>
 
       <div class="page-content page-shell">
-        <section aria-labelledby="microcontrollers-title">
-          <header class="section-bar reveal"><h2 id="microcontrollers-title">Embedded systems</h2><p>Projects using Linux, ESP32, Arduino, and Raspberry Pi.</p></header>
-          <div class="microcontroller-grid">
-            <article class="build-card microcontroller-card reveal">
-              <div class="embedded-diagram" aria-hidden="true"><span class="diagram-node">ESP32</span><span class="diagram-connection"></span><span class="diagram-node">ThingSpeak</span></div>
-              <div class="build-copy"><p class="build-status">ESP32 · B.E. project</p><h3>Smart ambulance &amp; patient monitoring</h3><p>An ambulance traffic-management project that sent patient data to hospitals through ThingSpeak. The code online is a 2026 rebuild with simulated sensors.</p><a class="build-link" href="https://github.com/kshatipra/Smart_Way_For_Ambulance" target="_blank" rel="noopener noreferrer">View code</a></div>
+        <section aria-labelledby="highlights-title">
+          <header class="section-bar reveal"><h2 id="highlights-title">Highlights</h2><p>The projects I would show you first.</p></header>
+          <div class="featured-projects">
+            <article class="project-card project-card-wide reveal">
+              <div class="project-visual photo-visual robot-visual">
+                <picture>
+                  <source srcset="./assets/person-following-robot-still.png" media="(prefers-reduced-motion: reduce)" />
+                  <img src="./assets/person-following-robot.gif" width="480" height="400" alt="Clip from the simulator, seen from above: the robot drives behind a person walking around a room." />
+                </picture>
+              </div>
+              <div class="project-copy">
+                <p class="card-label">ROS 2 · C++</p>
+                <h3>Person-following robot</h3>
+                <p>A robot finds a person with its LiDAR and drives behind them. It runs in a small simulator that I use instead of a real robot. It can’t avoid obstacles yet.</p>
+                <div class="link-row"><a class="build-link" href="https://github.com/kshatipra/person-following-robot" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
             </article>
-
-            <article class="build-card microcontroller-card reveal">
-              <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">Sensor service</span><span class="diagram-connection"></span><span class="diagram-node">Health manager</span></div>
-              <div class="build-copy"><p class="build-status">Linux · C++17</p><h3>MiniSDV</h3><p>A sensor service that sends data 100 times per second, and a manager that restarts it after a crash or hang.</p><a class="build-link" href="https://github.com/kshatipra/MiniSDV" target="_blank" rel="noopener noreferrer">View code</a></div>
+            <article class="project-card reveal">
+              <div class="embedded-diagram diagram-stack project-visual diagram-blue" aria-hidden="true"><div class="diagram-row"><span class="diagram-node">Sensor service</span><span class="diagram-connection"></span><span class="diagram-node">Subscriber</span></div><div class="diagram-row"><span class="diagram-node">Health manager</span><span class="diagram-connection"></span><span class="diagram-node">Restart</span></div></div>
+              <div class="project-copy">
+                <p class="card-label">Linux · C++17</p>
+                <h3>MiniSDV</h3>
+                <p>A sensor service that sends data 100 times per second, and a manager that restarts it after a crash or hang. The sensor is simulated.</p>
+                <div class="link-row"><a class="build-link" href="https://github.com/kshatipra/MiniSDV" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
             </article>
+            <article class="project-card reveal">
+              <div class="project-visual fleet-visual" aria-hidden="true">
+                <div class="fleet-ring"></div><span class="fleet-orbit-dot"></span>
+                <div class="fleet-metric"><strong>9.6</strong><span>flights average error</span></div>
+                <div class="visual-caption"><span>NASA C-MAPSS</span><span>Random forest</span></div>
+              </div>
+              <div class="project-copy">
+                <p class="card-label">Predictive maintenance</p>
+                <h3>NASA engine failure prediction</h3>
+                <p>Predicts how many flights a jet engine has left, using NASA’s simulated engine data. Always guessing the average would be off by 34.8 flights.</p>
+                <div class="link-row"><a class="build-link" href="https://github.com/kshatipra/engine-failure-prediction" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="embedded-diagram diagram-stack project-visual" aria-hidden="true"><div class="diagram-row"><span class="diagram-node">Vital signs</span><span class="diagram-connection"></span><span class="diagram-node">Hospital</span></div><div class="diagram-row"><span class="diagram-node">RFID tag</span><span class="diagram-connection"></span><span class="diagram-node">Traffic lights</span></div></div>
+              <div class="project-copy">
+                <p class="card-label">ESP32 · B.E. project, 2021</p>
+                <h3>Smart ambulance &amp; patient monitoring</h3>
+                <p>Traffic lights make way for an ambulance, and the hospital sees the patient’s heart rate, oxygen, and temperature on the way. The code online is a 2026 rebuild with simulated sensors.</p>
+                <div class="link-row"><a class="build-link" href="https://github.com/kshatipra/Smart_Way_For_Ambulance" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-visual log-visual" role="img" aria-label="Share of failed tests per device. D05 38 percent, D01 10 percent, D07 8 percent, D02 6 percent, D04 6 percent.">
+                <p>Failed tests, five worst devices</p>
+                <div class="log-row is-high"><span>D05</span><i style="--share: 100%"></i><b>38 %</b></div>
+                <div class="log-row"><span>D01</span><i style="--share: 26%"></i><b>10 %</b></div>
+                <div class="log-row"><span>D07</span><i style="--share: 21%"></i><b>8 %</b></div>
+                <div class="log-row"><span>D02</span><i style="--share: 16%"></i><b>6 %</b></div>
+                <div class="log-row"><span>D04</span><i style="--share: 16%"></i><b>6 %</b></div>
+              </div>
+              <div class="project-copy">
+                <p class="card-label">Test automation · Python</p>
+                <h3>Test log analyzer</h3>
+                <p>Reads a log of automated tests and shows whether the device, the new software version, or the test is the problem. In the example log, device D05 stands out.</p>
+                <div class="link-row"><a class="build-link" href="https://github.com/kshatipra/test-log-analyzer" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-visual photo-visual phones-visual">
+                <img src="./assets/kidhar-hai-trip.png" width="400" height="860" loading="lazy" alt="Kidhar Hai showing a bus connection from Red Fort to Nehru Place with one change." />
+                <img src="./assets/kidhar-hai-map.png" width="400" height="860" loading="lazy" alt="Kidhar Hai showing buses as dots on a map of Delhi." />
+              </div>
+              <div class="project-copy">
+                <p class="card-label">Web app · public transport</p>
+                <h3>Kidhar Hai?</h3>
+                <p>A bus planner for Delhi with 6,342 stops. It runs completely in the browser and uses the 2022–2024 timetable. Live bus positions are the next step.</p>
+                <div class="link-row"><a class="build-link" href="https://kshatipra.github.io/kidhar-hai/" target="_blank" rel="noopener noreferrer">Open the app</a><a class="build-link" href="https://github.com/kshatipra/kidhar-hai" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-visual photo-visual whole-visual">
+                <img src="./assets/wegweiser.png" width="1185" height="570" loading="lazy" alt="Start page of Wegweiser, with a signpost pointing to India and Deutschland." />
+              </div>
+              <div class="project-copy">
+                <p class="card-label">Web app · guide</p>
+                <h3>Wegweiser</h3>
+                <p>A guide for people moving from India to Germany, from the first application to finding friends. It has a points calculator for the Chancenkarte and a counter for student working days.</p>
+                <div class="link-row"><a class="build-link" href="https://kshatipra.github.io/wegweiser/" target="_blank" rel="noopener noreferrer">Open the guide</a><a class="build-link" href="https://github.com/kshatipra/wegweiser" target="_blank" rel="noopener noreferrer">View code</a></div>
+              </div>
+            </article>
+          </div>
+        </section>
 
-            <article class="build-card microcontroller-card reveal">
+        <section class="building-block" aria-labelledby="embedded-title">
+          <header class="section-bar reveal"><h2 id="embedded-title">More embedded systems</h2><p>Projects using Linux, Arduino, and Raspberry Pi.</p></header>
+          <div class="building-grid">
+            <article class="build-card reveal">
               <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">IMU</span><span class="diagram-connection"></span><span class="diagram-node">Linux</span></div>
               <div class="build-copy"><p class="build-status">Linux kernel · C</p><h3>Real-time sensor driver</h3><p>A kernel driver that reads a motion sensor 100 times per second and measures its own delays. Tested with a simulated sensor.</p><a class="build-link" href="https://github.com/kshatipra/rt-imu-driver" target="_blank" rel="noopener noreferrer">View code</a></div>
             </article>
-
-            <article class="build-card microcontroller-card reveal">
+            <article class="build-card reveal">
               <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">C / C++</span><span class="diagram-connection"></span><span class="diagram-node">Arduino</span></div>
               <div class="build-copy"><p class="build-status">Arduino · C/C++</p><h3>Robots</h3><p>Line-following, voice-controlled, and object-following robots, programmed in C/C++ and tested on hardware.</p><a class="build-link" href="https://github.com/kshatipra/Simple_Robotics" target="_blank" rel="noopener noreferrer">View code</a></div>
             </article>
-
-            <article class="build-card microcontroller-card reveal">
+            <article class="build-card reveal">
               <div class="embedded-diagram" aria-hidden="true"><span class="diagram-node">Remote control</span><span class="diagram-connection"></span><span class="diagram-node">Appliances</span></div>
               <div class="build-copy"><p class="build-status">Arduino · Raspberry Pi</p><h3>Home automation</h3><p>Remote control of home appliances using Arduino and Raspberry Pi.</p></div>
             </article>
           </div>
         </section>
 
-        <section class="building-block" aria-labelledby="selected-projects-title">
-          <header class="section-bar reveal"><h2 id="selected-projects-title">Completed AI/ML</h2><p>Two projects built to explore predictive maintenance and assistive computer vision.</p></header>
-          <div class="featured-projects">
-            <article class="project-card reveal">
-              <div class="project-visual fleet-visual" aria-hidden="true">
-                <div class="fleet-ring"></div><span class="fleet-orbit-dot"></span>
-                <div class="fleet-metric"><strong>12.8</strong><span>Baseline MAE · cycles</span></div>
-                <div class="visual-caption"><span>NASA CMAPSS</span><span>PySpark + MLflow</span></div>
-              </div>
-              <div class="project-copy">
-                <p class="card-label">Predictive maintenance</p>
-                <h3>Fleet reliability model and dashboard</h3>
-                <p>A Remaining Useful Life model and Streamlit dashboard for exploring predicted failure risk in NASA’s CMAPSS data.</p><a class="build-link" href="https://github.com/kshatipra/engine-failure-prediction" target="_blank" rel="noopener noreferrer">View a newer, simpler version</a>
-              </div>
-            </article>
-
-            <article class="project-card reveal">
-              <div class="project-visual vision-visual" aria-hidden="true">
-                <div class="vision-frame"><div class="vision-box box-person"><span>person</span></div><div class="vision-box box-text"><span>text</span></div></div>
-                <div class="visual-caption"><span>YOLOv8 + OCR</span><span>BLIP</span></div>
-              </div>
-              <div class="project-copy">
-                <p class="card-label">Assistive vision</p>
-                <h3>Speak to See</h3>
-                <p>A voice-driven tool that identifies objects, reads visible text, and describes the live camera view aloud.</p>
-              </div>
-            </article>
+        <section class="building-block" aria-labelledby="more-title">
+          <header class="section-bar reveal"><h2 id="more-title">Smaller projects</h2><p>Each one covers a single topic, with the code on GitHub. Most use simulated data.</p></header>
+          <div class="repo-groups">
+            <section class="repo-group reveal">
+              <h3>C++ and robotics</h3>
+              <ul>
+                <li><a href="https://github.com/kshatipra/kalman-filter-cpp" target="_blank" rel="noopener noreferrer">Kalman filter</a><span>Estimates a car’s position and speed from a noisy sensor.</span></li>
+                <li><a href="https://github.com/kshatipra/lidar-clustering-cpp" target="_blank" rel="noopener noreferrer">LiDAR clustering</a><span>Finds legs, objects, and walls in a LiDAR scan.</span></li>
+                <li><a href="https://github.com/kshatipra/pid-speed-control-cpp" target="_blank" rel="noopener noreferrer">PID speed control</a><span>Cruise control for a simulated car, also uphill.</span></li>
+                <li><a href="https://github.com/kshatipra/sensor-pipeline-cpp" target="_blank" rel="noopener noreferrer">Sensor pipeline</a><span>Two threads read a sensor and raise an alarm when it gets too hot.</span></li>
+                <li><a href="https://github.com/kshatipra/astar-path-planner" target="_blank" rel="noopener noreferrer">A* path planner</a><span>Finds the shortest way through a map and compares A* with Dijkstra.</span></li>
+                <li><a href="https://github.com/kshatipra/occupancy-grid-mapping" target="_blank" rel="noopener noreferrer">Occupancy grid mapping</a><span>A simulated robot draws a map of two rooms from its LiDAR scans.</span></li>
+              </ul>
+            </section>
+            <section class="repo-group reveal">
+              <h3>Computer vision and machine learning</h3>
+              <ul>
+                <li><a href="https://github.com/kshatipra/lane-detection-opencv" target="_blank" rel="noopener noreferrer">Lane detection</a><span>Finds the lane lines in a road picture and the car’s position between them.</span></li>
+                <li><a href="https://github.com/kshatipra/defect-detection-opencv" target="_blank" rel="noopener noreferrer">Defect detection</a><span>Marks scratches, holes, and dents on pictures of metal parts.</span></li>
+                <li><a href="https://github.com/kshatipra/digit-recognition-from-scratch" target="_blank" rel="noopener noreferrer">Digit recognition</a><span>A neural network for handwritten digits, written with NumPy only.</span></li>
+                <li><a href="https://github.com/kshatipra/model-drift-monitor" target="_blank" rel="noopener noreferrer">Model drift monitor</a><span>Warns when new data no longer looks like the training data.</span></li>
+                <li><a href="https://github.com/kshatipra/cv-job-matcher" target="_blank" rel="noopener noreferrer">CV and job matcher</a><span>Sorts job descriptions by how well they fit a CV.</span></li>
+              </ul>
+            </section>
+            <section class="repo-group reveal">
+              <h3>Automotive</h3>
+              <ul>
+                <li><a href="https://github.com/kshatipra/can-bus-decoder" target="_blank" rel="noopener noreferrer">CAN bus decoder</a><span>Turns recorded CAN messages into speed, brake, and steering values.</span></li>
+                <li><a href="https://github.com/kshatipra/uds-diagnostics-simulator" target="_blank" rel="noopener noreferrer">UDS diagnostics simulator</a><span>A simulated control unit, and a tester that reads and clears its fault codes.</span></li>
+                <li><a href="https://github.com/kshatipra/can-intrusion-detector" target="_blank" rel="noopener noreferrer">CAN intrusion detector</a><span>Notices fake messages on a simulated CAN bus.</span></li>
+              </ul>
+            </section>
+            <section class="repo-group reveal">
+              <h3>Testing and DevOps</h3>
+              <ul>
+                <li><a href="https://github.com/kshatipra/robot-framework-ecu-tests" target="_blank" rel="noopener noreferrer">ECU tests with Robot Framework</a><span>Readable automated tests for a simulated car window.</span></li>
+                <li><a href="https://github.com/kshatipra/requirements-traceability" target="_blank" rel="noopener noreferrer">Requirements traceability</a><span>Links requirements to test results and lists the gaps.</span></li>
+                <li><a href="https://github.com/kshatipra/devops-pipeline-demo" target="_blank" rel="noopener noreferrer">DevOps pipeline</a><span>Shows how a change gets from a commit to a running program.</span></li>
+                <li><a href="https://github.com/kshatipra/ansible-test-bench-setup" target="_blank" rel="noopener noreferrer">Test bench setup with Ansible</a><span>Sets up the Linux computer of every test bench in the same way.</span></li>
+              </ul>
+            </section>
+            <section class="repo-group reveal">
+              <h3>Factory machines and sensors</h3>
+              <ul>
+                <li><a href="https://github.com/kshatipra/virtual-plc-docker" target="_blank" rel="noopener noreferrer">Virtual PLC in Docker</a><span>A software PLC controls a simulated water tank over Modbus TCP.</span></li>
+                <li><a href="https://github.com/kshatipra/opcua-machine-monitor" target="_blank" rel="noopener noreferrer">OPC UA machine monitor</a><span>Records the state changes of a simulated machine and its downtime.</span></li>
+                <li><a href="https://github.com/kshatipra/mqtt-sensor-dashboard" target="_blank" rel="noopener noreferrer">MQTT sensor dashboard</a><span>Three simulated room sensors on a live Grafana dashboard.</span></li>
+              </ul>
+            </section>
+            <section class="repo-group reveal">
+              <h3>IT service and team tools</h3>
+              <ul>
+                <li><a href="https://github.com/kshatipra/itsm-ticket-desk" target="_blank" rel="noopener noreferrer">IT ticket desk</a><span>A helpdesk app that works out a ticket’s priority and deadline.</span></li>
+                <li><a href="https://github.com/kshatipra/freshservice-ticket-connector" target="_blank" rel="noopener noreferrer">Freshservice connector</a><span>Opens a helpdesk ticket when an automated test fails.</span></li>
+                <li><a href="https://github.com/kshatipra/n8n-alert-workflow" target="_blank" rel="noopener noreferrer">Alert workflow in n8n</a><span>Decides who should hear about an alert.</span></li>
+                <li><a href="https://github.com/kshatipra/powerbi-production-report" target="_blank" rel="noopener noreferrer">Power BI production report</a><span>Data and formulas for three production lines. The report file is still missing.</span></li>
+                <li><a href="https://github.com/kshatipra/sprint-metrics" target="_blank" rel="noopener noreferrer">Sprint metrics</a><span>Calculates a team’s sprint numbers from an exported board.</span></li>
+                <li><a href="https://github.com/kshatipra/job-tracker-api" target="_blank" rel="noopener noreferrer">Job tracker API</a><span>Keeps track of job applications, built with FastAPI and SQLite.</span></li>
+              </ul>
+            </section>
           </div>
         </section>
 
@@ -103,8 +214,8 @@
           <header class="section-bar reveal"><h2 id="building-title">Personal projects in progress</h2><p>Ideas I am still shaping, kept separate from completed work.</p></header>
           <div class="building-grid">
             <article class="build-card reveal">
-              <div class="build-visual build-visual-route" aria-hidden="true"><span class="route-line"></span><i class="route-stop stop-one"></i><i class="route-stop stop-two"></i><i class="route-stop stop-three"></i><i class="route-stop stop-four"></i><b class="route-vehicle"></b></div>
-              <div class="build-copy"><p class="build-status">In progress</p><h3>Bus tracking for public transport</h3><p>A bus-tracking system designed for government-run bus services in India.</p></div>
+              <div class="build-visual vision-visual" aria-hidden="true"><div class="vision-frame"><div class="vision-box box-person"><span>person</span></div><div class="vision-box box-text"><span>text</span></div></div></div>
+              <div class="build-copy"><p class="build-status">In progress</p><h3>Speak to See</h3><p>A voice-driven tool for blind people that names objects, reads text aloud, and describes what the camera sees. I’m still testing it.</p></div>
             </article>
 
             <article class="build-card reveal">
